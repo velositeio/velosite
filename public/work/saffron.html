@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saffron Table</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+:root{color-scheme:dark;--bg:#160d09;--ink:#f8ecdf;--mute:#bfa996;--acc:#f2a516;--acc-ink:#160d09;--card:#21150f;--line:rgba(248,236,223,.12);--fh:Marcellus;--fw:400;--fb:"DM Sans"}
+.art{background:radial-gradient(circle at 42% 40%,#fff3d6 0 6%,transparent 6.5%),radial-gradient(circle at 58% 56%,#7a2a12 0 9%,transparent 9.5%),radial-gradient(circle at 50% 50%,#f2a516 0 26%,#e07b12 26.5% 33%,#f6efe6 33.5% 46%,#d9cfc4 46.5% 49%,transparent 49.5%),radial-gradient(circle at 50% 50%,#3a1f12,#160d09 70%)}
+</style>
+</head>
+<body>
+<header class="bar"><div class="w"><a class="brand" href="#top">Saffron Table</a><nav class="links"><a href="#menu">Menu</a><a href="#hours">Hours</a><a href="#reserve">Reserve</a></nav><a class="b" href="#reserve">Reserve a table</a><button class="burger" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main id="top">
+<section class="hero"><div class="w">
+<div><h1>Slow-cooked curries and tandoor fire.</h1><p>Family recipes, spices ground in-house and breads straight from the clay oven. Dine in, or order delivery to your door.</p><div class="act"><a class="b" href="#reserve">Reserve a table</a><a class="b o" href="#menu">View the menu</a></div></div>
+<div class="art" data-spin><div class="chip">Chef's special<b>Saffron lamb biryani</b></div></div>
+</div></section>
+<div class="tick" aria-hidden="true"><div><span>Tandoor breads</span><span>Slow-cooked curries</span><span>Spices ground daily</span><span>Dine in or delivery</span><span>Tandoor breads</span><span>Slow-cooked curries</span><span>Spices ground daily</span><span>Dine in or delivery</span><span>Tandoor breads</span><span>Slow-cooked curries</span><span>Spices ground daily</span><span>Dine in or delivery</span><span>Tandoor breads</span><span>Slow-cooked curries</span><span>Spices ground daily</span><span>Dine in or delivery</span></div></div>
+<section class="sec" id="menu"><div class="w">
+<h2 class="rv">From the menu</h2><p class="lede rv">A short menu that changes with the season. Vegetarian and vegan dishes are marked on the full menu.</p>
+<div class="cards">
+<article class="card rv"><h3>Paneer tikka</h3><p>Charred cottage cheese, peppers and mint chutney from the tandoor.</p><span class="pr">$14</span></article>
+<article class="card rv"><h3>Lamb biryani</h3><p>Slow-cooked lamb layered with saffron rice and sealed under dough.</p><span class="pr">$19</span></article>
+<article class="card rv"><h3>Saffron kulfi</h3><p>Dense, creamy ice cream with pistachio and cardamom.</p><span class="pr">$8</span></article>
+</div></div></section>
+<section class="sec" id="hours"><div class="w split">
+<div class="rv"><h2>Hours</h2><p class="lede">Walk-ins welcome at lunch. We recommend booking for dinner and weekends.</p>
+<ul class="list"><li>Lunch, Tuesday to Sunday<span>12pm – 3pm</span></li><li>Dinner, Tuesday to Sunday<span>6pm – 11pm</span></li><li>Monday<span>Closed</span></li></ul></div>
+<form class="form rv" id="reserve"><h3>Reserve a table</h3>
+<label>Name<input name="n" required></label><label>Guests<select name="g"><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+<label>Date<input name="d" type="date" required></label><label>Time<select name="t"><option>6:00pm</option><option>7:00pm</option><option>8:00pm</option><option>9:00pm</option></select></label>
+<div class="f"><button class="b" type="submit">Request table</button></div>
+<p class="done">Thanks! This is a concept site, so no table was reserved.</p></form>
+</div></section>
+</main>
+<footer class="foot"><div class="w"><span>© Saffron Table</span><span>Concept site by Velosite</span></div></footer>
+<a class="back" href="../index.html#work">← Back to Velosite</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

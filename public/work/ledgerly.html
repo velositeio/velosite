@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ledgerly</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+:root{--bg:#ffffff;--ink:#0b1020;--mute:#5b6274;--acc:#5b5bf0;--card:#f6f7fb;--line:rgba(11,16,32,.1);--fh:Manrope;--fw:700;--ls:-.03em;--fb:Manrope;--r:12px;--rc:16px;--ra:24px}
+.art{background:linear-gradient(150deg,#7b7bf7,#3a35c9);display:grid;place-items:center;padding:12%}
+.dash{width:100%;background:#fff;border-radius:16px;padding:20px;box-shadow:0 24px 60px rgba(20,16,90,.35)}
+.dash small{color:var(--mute);font-size:13px}.dash b{display:block;font-size:28px;margin:2px 0 16px}
+.bars{display:flex;align-items:end;gap:8px;height:110px}.bars i{flex:1;border-radius:6px 6px 2px 2px;background:#dcdcfb}.bars i:nth-child(5),.bars i:nth-child(7){background:var(--acc)}
+.art .chip{left:auto;right:20px;top:20px;bottom:auto}
+</style>
+</head>
+<body>
+<header class="bar"><div class="w"><a class="brand" href="#top">Ledgerly</a><nav class="links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#demo">Demo</a></nav><a class="b" href="#demo">Book a demo</a><button class="burger" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main id="top">
+<section class="hero"><div class="w">
+<div><h1>Close your books in hours, not days.</h1><p>Ledgerly connects your bank, cards and invoices, matches every transaction and shows your cash position in real time.</p><div class="act"><a class="b" href="#demo">Book a demo</a><a class="b o" href="#pricing">See pricing</a></div></div>
+<div class="art"><div class="dash"><small>Cash on hand</small><b data-count="248190" data-pre="$">$248,190</b><div class="bars" data-bars><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:66%"></i><i style="height:80%"></i><i style="height:62%"></i><i style="height:92%"></i></div></div><div class="chip">Matched today<b>312 transactions</b></div></div>
+</div></section>
+<div class="tick" aria-hidden="true"><div><span>Auto-reconcile</span><span>Live cash view</span><span>Smart invoicing</span><span>14-day free trial</span><span>Auto-reconcile</span><span>Live cash view</span><span>Smart invoicing</span><span>14-day free trial</span><span>Auto-reconcile</span><span>Live cash view</span><span>Smart invoicing</span><span>14-day free trial</span><span>Auto-reconcile</span><span>Live cash view</span><span>Smart invoicing</span><span>14-day free trial</span></div></div>
+<section class="sec" id="features"><div class="w">
+<h2 class="rv">Finance on autopilot</h2><p class="lede rv">Built for small finance teams that are tired of spreadsheets at month end.</p>
+<div class="cards">
+<article class="card rv"><h3>Auto-reconcile</h3><p>Transactions are matched to invoices and receipts as they arrive.</p><span class="pr">Bank and card feeds</span></article>
+<article class="card rv"><h3>Live cash view</h3><p>See money in, money out and runway on one screen, updated hourly.</p><span class="pr">Real-time dashboard</span></article>
+<article class="card rv"><h3>Smart invoicing</h3><p>Send invoices that follow up on their own and accept card payments.</p><span class="pr">Automatic reminders</span></article>
+</div></div></section>
+<section class="sec" id="pricing"><div class="w split">
+<div class="rv"><h2>Simple pricing</h2><p class="lede">Every plan includes unlimited users and a 14-day free trial.</p>
+<ul class="list"><li>Starter<span>$19 per month</span></li><li>Growth<span>$49 per month</span></li><li>Scale<span>Talk to us</span></li></ul></div>
+<form class="form rv" id="demo"><h3>Book a demo</h3>
+<label>Name<input name="n" required></label><label>Work email<input name="e" type="email" required></label>
+<label class="f">Company size<select name="s"><option>1 – 10</option><option>11 – 50</option><option>51 – 200</option><option>200+</option></select></label>
+<div class="f"><button class="b" type="submit">Request demo</button></div>
+<p class="done">Thanks! This is a concept site, so no demo was booked.</p></form>
+</div></section>
+</main>
+<footer class="foot"><div class="w"><span>© Ledgerly</span><span>Concept site by Velosite</span></div></footer>
+<a class="back" href="../index.html#work">← Back to Velosite</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

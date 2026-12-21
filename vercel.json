@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "public",
+  "functions": { "api/book.js": { "maxDuration": 20 } }
+}

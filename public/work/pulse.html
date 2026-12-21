@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+:root{color-scheme:dark;--bg:#0e0f11;--ink:#f2f2f2;--mute:#9a9da3;--acc:#c6ff3d;--acc-ink:#0e0f11;--card:#17181b;--line:rgba(255,255,255,.1);--fh:Anton;--fw:400;--ls:.01em;--fb:Inter;--r:8px;--rc:12px;--ra:12px}
+.hero h1,.sec h2{text-transform:uppercase}
+.art{background:repeating-linear-gradient(-55deg,#c6ff3d 0 18px,#0e0f11 18px 46px),#0e0f11}
+.art::before{content:"";position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle,#17181b 0 58%,#c6ff3d 58.5% 64%,#17181b 64.5%)}
+</style>
+</head>
+<body>
+<header class="bar"><div class="w"><a class="brand" href="#top">PULSE STUDIO</a><nav class="links"><a href="#classes">Classes</a><a href="#plans">Plans</a><a href="#trial">Free trial</a></nav><a class="b" href="#trial">Book free trial</a><button class="burger" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main id="top">
+<section class="hero"><div class="w">
+<div><h1>Train hard. Recover smart. Repeat.</h1><p>Small-group classes with coaches who know your name. Strength, HIIT and mobility, seven days a week.</p><div class="act"><a class="b" href="#trial">Book a free trial</a><a class="b o" href="#classes">See classes</a></div></div>
+<div class="art" data-slide><div class="chip">Next class<b>HIIT · 6:30pm</b></div></div>
+</div></section>
+<div class="tick" aria-hidden="true"><div><span>HIIT</span><span>Strength</span><span>Mobility</span><span>Max 12 per class</span><span>First class free</span><span>HIIT</span><span>Strength</span><span>Mobility</span><span>Max 12 per class</span><span>First class free</span><span>HIIT</span><span>Strength</span><span>Mobility</span><span>Max 12 per class</span><span>First class free</span><span>HIIT</span><span>Strength</span><span>Mobility</span><span>Max 12 per class</span><span>First class free</span></div></div>
+<section class="sec" id="classes"><div class="w">
+<h2 class="rv">Classes</h2><p class="lede rv">Every class is capped at 12 people, so the coach can correct your form.</p>
+<div class="cards">
+<article class="card rv"><h3>HIIT</h3><p>Fast intervals that build engine and burn energy. All levels welcome.</p><span class="pr">45 min · daily</span></article>
+<article class="card rv"><h3>Strength</h3><p>Barbell and dumbbell work with clear progressions week to week.</p><span class="pr">60 min · Mon, Wed, Fri</span></article>
+<article class="card rv"><h3>Mobility</h3><p>Stretching and control work to move better and recover faster.</p><span class="pr">30 min · Tue, Thu, Sun</span></article>
+</div></div></section>
+<section class="sec" id="plans"><div class="w split">
+<div class="rv"><h2>Plans</h2><p class="lede">No joining fee. Pause or cancel any time from your account.</p>
+<ul class="list"><li>Drop-in<span>$15 per class</span></li><li>Monthly unlimited<span>$79 per month</span></li><li>Annual unlimited<span>$790 per year</span></li></ul></div>
+<form class="form rv" id="trial"><h3>Book a free trial</h3>
+<label>Name<input name="n" required></label><label>Email<input name="e" type="email" required></label>
+<label>Class<select name="c"><option>HIIT</option><option>Strength</option><option>Mobility</option></select></label>
+<label>Preferred day<input name="d" type="date" required></label>
+<div class="f"><button class="b" type="submit">Book my trial</button></div>
+<p class="done">Thanks! This is a concept site, so no trial was booked.</p></form>
+</div></section>
+</main>
+<footer class="foot"><div class="w"><span>© Pulse Studio</span><span>Concept site by Velosite</span></div></footer>
+<a class="back" href="../index.html#work">← Back to Velosite</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

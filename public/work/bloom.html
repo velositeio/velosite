@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloom Salon</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+:root{--bg:#fff4ef;--ink:#2b1519;--mute:#7a5a60;--acc:#c2456b;--card:#ffffff;--line:rgba(43,21,25,.1);--fh:"DM Serif Display";--fw:400;--fb:"DM Sans";--ra:50% 50% 28px 28px}
+.art{background:radial-gradient(circle at 72% 76%,#ffe3d6 0 11%,transparent 11.5%),radial-gradient(circle at 30% 30%,#ffd1c2,#e46f8f 55%,#7a2346)}
+</style>
+</head>
+<body>
+<header class="bar"><div class="w"><a class="brand" href="#top">Bloom Salon</a><nav class="links"><a href="#services">Services</a><a href="#hours">Hours</a><a href="#book">Book</a></nav><a class="b" href="#book">Book a slot</a><button class="burger" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main id="top">
+<section class="hero"><div class="w">
+<div><h1>Hair, skin and nails, done with care.</h1><p>A calm studio for cuts, colour, facials and nail art. Walk in, or book online in under a minute.</p><div class="act"><a class="b" href="#book">Book a slot</a><a class="b o" href="#services">See prices</a></div></div>
+<div class="art"><div class="chip">Next free slot<b>Today, 4:30pm</b></div></div>
+</div></section>
+<div class="tick" aria-hidden="true"><div><span>Hair</span><span>Skin</span><span>Nails</span><span>Walk-ins welcome</span><span>Open every day</span><span>Hair</span><span>Skin</span><span>Nails</span><span>Walk-ins welcome</span><span>Open every day</span><span>Hair</span><span>Skin</span><span>Nails</span><span>Walk-ins welcome</span><span>Open every day</span><span>Hair</span><span>Skin</span><span>Nails</span><span>Walk-ins welcome</span><span>Open every day</span></div></div>
+<section class="sec" id="services"><div class="w">
+<h2 class="rv">Services and prices</h2><p class="lede rv">Every visit starts with a short consultation so we get it right the first time.</p>
+<div class="cards">
+<article class="card rv"><h3>Haircut and styling</h3><p>Wash, cut and blow-dry for any length, with styling advice to keep it looking fresh.</p><span class="pr">from $25</span></article>
+<article class="card rv"><h3>Facials</h3><p>Deep-cleansing and hydrating facials matched to your skin type.</p><span class="pr">from $45</span></article>
+<article class="card rv"><h3>Nail art</h3><p>Gel, acrylic and hand-painted designs, plus manicures and pedicures.</p><span class="pr">from $30</span></article>
+</div></div></section>
+<section class="sec" id="hours"><div class="w split">
+<div class="rv"><h2>Opening hours</h2><p class="lede">Open every day. Evening slots fill quickly, so book ahead for weekends.</p>
+<ul class="list"><li>Monday to Friday<span>10am – 9pm</span></li><li>Saturday<span>9am – 9pm</span></li><li>Sunday<span>10am – 6pm</span></li></ul></div>
+<form class="form rv" id="book"><h3>Book a slot</h3>
+<label>Name<input name="n" required></label><label>Phone<input name="p" type="tel" required></label>
+<label>Service<select name="s"><option>Haircut and styling</option><option>Facial</option><option>Nail art</option></select></label>
+<label>Date<input name="d" type="date" required></label>
+<div class="f"><button class="b" type="submit">Request booking</button></div>
+<p class="done">Thanks! This is a concept site, so no booking was made.</p></form>
+</div></section>
+</main>
+<footer class="foot"><div class="w"><span>© Bloom Salon</span><span>Concept site by Velosite</span></div></footer>
+<a class="back" href="../index.html#work">← Back to Velosite</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

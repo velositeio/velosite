@@ -2,7 +2,7 @@
   "name": "velosite",
   "description": "Velosite website and booking backend",
   "scripts": {
-    "start": "node server.js",
+    "start": "node --env-file-if-exists=.env server.js",
     "check": "node scripts/check.js"
   },
   "dependencies": {
@@ -13,6 +13,6 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=20.12"
+    "node": "24.x"
   }
 }

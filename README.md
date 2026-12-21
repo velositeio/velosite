@@ -10,11 +10,10 @@ When a client books a call on the site:
 
 ```
 public/               the website (index.html, work/ demo sites, work/thumbs/ screenshots)
-api/book.js           booking endpoint: POST /api/book
+lib/book.js           booking endpoint: POST /api/book
 lib/                  config, validation, database, email and email templates
 supabase/schema.sql   database table
-server.js             local server (also runs on Render or Railway)
-vercel.json           Vercel settings
+server.js             the Express app (runs locally and on Vercel)
 .env.example          every setting the backend needs
 ```
 
@@ -51,7 +50,7 @@ Before you add any keys, everything still works locally. Bookings are saved to `
 ## 4. Go live on Vercel with velosite.io
 
 1. Push this folder to a private GitHub repository.
-2. On https://vercel.com click **Add New → Project** and import the repository. Choose the framework preset **Other**.
+2. On https://vercel.com click **Add New → Project** and import the repository. Vercel detects Express automatically, so leave the build settings empty.
 3. In **Settings → Environment Variables**, add every line from `.env.example` with your real values.
 4. Deploy. Then open **Settings → Domains**, add `velosite.io` and follow the DNS steps at your domain registrar.
 
